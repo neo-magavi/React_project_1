@@ -1,6 +1,36 @@
 import React from 'react'
+import { motion } from 'framer-motion';
 
 const Desription = () => {
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.1
+      }
+    }
+  };
+  const itemVariants = {
+    hidden: { opacity: 0, x: -20 },
+    visible: {
+      opacity: 1,
+      x: 0,
+      transition: {
+        duration: 0.8
+      }
+    }
+  };
+  const itemVariants_revers = {
+    hidden: { opacity: 0, x: 20 },
+    visible: {
+      opacity: 1,
+      x: 0,
+      transition: {
+        duration: 0.8
+      }
+    }
+  };
   return (
     <div>
       <div className='row'>
@@ -25,7 +55,7 @@ const Desription = () => {
                       background: 'linear-gradient(135deg, #1aff0eff 0%, #002afbff 100%)'
                     }}>
                     <div className='text-center p-4'>
-                      <img src='/images/lag1.jpg'
+                      <img src={`${process.env.PUBLIC_URL}/images/lag1.jpg`}
                         alt='жабонька'
                         className='img-fluid rounded-circle shadow-lg md-3'
                         style={{
@@ -62,6 +92,56 @@ const Desription = () => {
                       </div>
                     </div>
                   </div>
+
+                  <motion.div className='mb-4'
+                    variants={containerVariants}
+                    initial="hidden"
+                    animate="visible">
+                    <h4 className='text-success mb-3'>Техничскаие навыки</h4>
+                    <div className='row'>
+                      <div className='col-md-6'>
+                        <h6>Frontend</h6>
+                        <div className='mb-2'>
+                          <motion.span variants={itemVariants}
+                            className='badge bg-primary me-1'>React</motion.span>
+                          <motion.span variants={itemVariants}
+                            className='badge bg-primary me-1'>CSS</motion.span>
+                          <motion.span variants={itemVariants}
+                            className='badge bg-primary me-1'>javascript</motion.span>
+                        </div>
+                        <div className='mb-2'>
+                          <motion.span variants={itemVariants_revers}
+                            className='badge bg-secondary me-1'>React</motion.span>
+                          <motion.span variants={itemVariants_revers}
+                            className='badge bg-secondary me-1'>CSS</motion.span>
+                          <motion.span variants={itemVariants_revers}
+                            className='badge bg-secondary me-1'>javascript</motion.span>
+                        </div>
+                      </div>
+                      <div className='col-md-6'>
+                        <h6>Frontend</h6>
+                        <div className='mb-2'>
+                          <motion.span variants={itemVariants}
+                            className='badge bg-primary me-1'>React</motion.span>
+                          <motion.span variants={itemVariants}
+                            className='badge bg-primary me-1'>CSS</motion.span>
+                          <motion.span variants={itemVariants}
+                            className='badge bg-primary me-1'>javascript</motion.span>
+                        </div>
+                        <div className='mb-2'>
+                          <motion.span variants={itemVariants_revers}
+                            className='badge bg-secondary me-1'>React</motion.span>
+                          <motion.span variants={itemVariants_revers}
+                            className='badge bg-secondary me-1'>CSS</motion.span>
+                          <motion.span variants={itemVariants_revers}
+                            className='badge bg-secondary me-1'>javascript</motion.span>
+                        </div>
+                      </div>
+                    </div>
+                  </motion.div>
+
+
+
                   <div className='md-4'>
                     <h3 className='text-warning md-3'>
                       Образование

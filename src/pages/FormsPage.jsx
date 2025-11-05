@@ -5,26 +5,30 @@ const FormsPage = () => {
     <div>
       <div className='row'>
         <div className='col-md-12'>
-          <h2 className='text-ctnter mb-5'>Формы</h2>
+          {/* <h2 className='text-ctnter mb-5'>Формы</h2> */}
         </div>
       </div>
       <div className='row'>
         <div className='col-md-12'>
           <div className='card'>
             <div className='card-body'>
-              <h4 className='card-title'>Форма регистрации</h4>
+              <h4 className='card-title'>Заполните заявку на обратную связь</h4>
               <form>
-                <div className='mb-3'>
-                  <label className='form-label'>Имя: </label>
-                  <input type='text' placeholder='Введите имя' className='form-control'></input>
+                <div className='mb-2'>
+                  <label className='form-label'></label>
+                  <input type='text' placeholder='Фамилия' className='form-control'></input>
                 </div>
-                <div className='mb-3'>
-                  <label className='form-label'>Фамилия: </label>
-                  <input type='text' placeholder='Введите Фамилию' className='form-control'></input>
+                <div className='mb-2'>
+                  <label className='form-label'></label>
+                  <input type='text' placeholder='Имя' className='form-control'></input>
                 </div>
-                <div className='mb-3'>
-                  <label className='form-label'>Отчество: </label>
-                  <input type='text' placeholder='Введите Отчество' className='form-control'></input>
+                <div className='mb-2'>
+                  <label className='form-label'></label>
+                  <input type='text' placeholder='Отчество' className='form-control'></input>
+                </div>
+                <div className='mb-2'>
+                  <label className='form-label'></label>
+                  <input type='email' placeholder='Email' className='form-control'></input>
                 </div>
                 <button type='submit' className='btn btn-outline-primary'>Отправить</button>
               </form>

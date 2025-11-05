@@ -27,13 +27,13 @@ function App() {
                 <span>Мое приложение</span>
               </div>
               <div className='col-md-8'>
-                <Link to="/" className='text-white text-decoration-none me-3'>Главная страница</Link>
+                <Link to="/" className='text-white text-decoration-none me-3'>Главная</Link>
                 <Link to="/cards" className='text-white text-decoration-none me-3'>Лягушата</Link>
                 <Link to="/tables" className='text-white text-decoration-none me-3'>Таблицы</Link>
                 <Link to="/human" className='text-white text-decoration-none me-3'>ПЧеловеки</Link>
                 <Link to="/description" className='text-white text-decoration-none me-3'>Описание</Link>
-                {/* <Link to="/forms" className='text-white text-decoration-none me-3'>Формы</Link>
-                <Link to="/maps" className='text-white text-decoration-none me-3'>Карты</Link>
+                <Link to="/forms" className='text-white text-decoration-none me-3'>Формы</Link>
+                {/* <Link to="/maps" className='text-white text-decoration-none me-3'>Карты</Link>
                 <Link to="/users" className='text-white text-decoration-none me-3'>Пользователи</Link>
                 <Link to="/typescript" className='text-white text-decoration-none me-3'>Typescript</Link>
                 <Link to="/calc" className='text-white text-decoration-none me-3'>Калькулятор</Link>
@@ -49,8 +49,8 @@ function App() {
             <Route path='/tables' element={<TablesPage />} />
             <Route path='/human' element={<PeoplePage />} />
             <Route path='/description' element={<Desription />} />
-            {/* <Route path='/forms' element={<FormsPage />} />
-            <Route path='/maps' element={<MapsPage />} />
+            <Route path='/forms' element={<FormsPage />} />
+            {/* <Route path='/maps' element={<MapsPage />} />
             <Route path='/users' element={<UserPage />} />
             <Route path='/typescript' element={<TypeScriptPages />} />
             <Route path='/calc' element={<CalculatePage />} />
